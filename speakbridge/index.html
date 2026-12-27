@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SpeakBridge — voice translator</title>
+<meta name="description" content="Voice translator: speak and hear the translation.">
+<meta name="theme-color" content="#0b1020">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header><b>Speak<i>Bridge</i></b><span id="net"></span><button id="ui" type="button">EN</button></header>
+<main>
+<section class="side b" id="sideB">
+  <div class="top"><button type="button" class="pick" id="pickB"></button><select id="langB" hidden></select>
+    <div class="tools"><button type="button" id="flip" aria-label="Rotate"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 0 1 14-5l2 2M20 4v5h-5M20 12a8 8 0 0 1-14 5l-2-2M4 20v-5h5"/></svg></button><button type="button" data-say="B" aria-label="Listen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9zM16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11"/></svg></button><button type="button" data-copy="B" aria-label="Copy"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 9h11v11H9zM15 9V4H4v11h5"/></svg></button></div></div>
+  <p class="out" id="outB" aria-live="polite"></p>
+  <button class="mic" id="micB" type="button" aria-label="Speak"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3zM5 11a7 7 0 0 0 14 0M12 18v3M8 21h8"/></svg></button>
+</section>
+<div class="middle"><p id="status" role="status"></p><button id="swap" type="button" aria-label="Swap"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4v15m0 0l-4-4m4 4l4-4M16 20V5m0 0l-4 4m4-4l4 4"/></svg></button></div>
+<section class="side a" id="sideA">
+  <div class="top"><button type="button" class="pick" id="pickA"></button><select id="langA" hidden></select>
+    <div class="tools"><button type="button" data-say="A" aria-label="Listen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9zM16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11"/></svg></button><button type="button" data-copy="A" aria-label="Copy"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 9h11v11H9zM15 9V4H4v11h5"/></svg></button></div></div>
+  <p class="out" id="outA" aria-live="polite"></p>
+  <button class="mic" id="micA" type="button" aria-label="Speak"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3zM5 11a7 7 0 0 0 14 0M12 18v3M8 21h8"/></svg></button>
+</section>
+<form id="form"><button type="button" id="openBook" class="round"></button><input id="text" maxlength="1000" autocomplete="off"><button id="send" class="round" aria-label="Send"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-7l7 7-7 7"/></svg></button><button type="button" id="openHist" class="round"></button></form>
+</main>
+<dialog id="sheet"><div class="head"><b id="sheetTitle"></b><button type="button" id="close">✕</button></div><div id="sheetBody"></div></dialog>
+<dialog id="langs"><div class="head"><input id="find" type="search" autocomplete="off"><button type="button" id="langClose">✕</button></div><div id="langList"></div></dialog>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

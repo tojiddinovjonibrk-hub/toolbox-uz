@@ -1,358 +1,39 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="PROTOOLS Premium — расширенные возможности онлайн-инструментов.">
-  <meta name="theme-color" content="#111827">
-  <title>PROTOOLS Premium — Дополнительные возможности</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Премиум — PROTOOLS</title>
+<meta name="description" content="О платных функциях PROTOOLS.">
+<meta name="robots" content="index, follow">
+<meta name="google-site-verification" content="ME0i4nkoz44r7HluUTEK52kwry03ZPUGlnZuqxpHlek">
+<link rel="canonical" href="https://tojiddinovjonibrk-hub.github.io/toolbox-uz/premium.html"><link rel="alternate" hreflang="ru" href="https://tojiddinovjonibrk-hub.github.io/toolbox-uz/premium.html"><link rel="alternate" hreflang="uz" href="https://tojiddinovjonibrk-hub.github.io/toolbox-uz/uz/premium.html"><link rel="alternate" hreflang="en" href="https://tojiddinovjonibrk-hub.github.io/toolbox-uz/en/premium.html"><link rel="alternate" hreflang="x-default" href="https://tojiddinovjonibrk-hub.github.io/toolbox-uz/premium.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="PROTOOLS">
+<meta property="og:title" content="Премиум"><meta property="og:description" content="О платных функциях PROTOOLS.">
+<meta property="og:url" content="https://tojiddinovjonibrk-hub.github.io/toolbox-uz/premium.html"><meta property="og:image" content="https://tojiddinovjonibrk-hub.github.io/toolbox-uz/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#4f46e5">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('pt-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}catch(e){}</script>
+<link rel="stylesheet" href="assets/style.css?v=b103ce31">
 
-  <style>
-    * { box-sizing: border-box; }
-
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      color: #172033;
-      background: #f5f7fb;
-    }
-
-    header {
-      background: white;
-      border-bottom: 1px solid #e8ebf2;
-      padding: 18px 6%;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 15px;
-    }
-
-    .logo {
-      font-size: 23px;
-      font-weight: 800;
-      color: #4f46e5;
-      text-decoration: none;
-    }
-
-    nav {
-      display: flex;
-      align-items: center;
-      gap: 22px;
-      flex-wrap: wrap;
-    }
-
-    nav a {
-      color: #475569;
-      text-decoration: none;
-      font-size: 14px;
-    }
-
-    nav a:hover { color: #4f46e5; }
-
-    button {
-      cursor: pointer;
-      border: 0;
-      border-radius: 9px;
-      padding: 10px 15px;
-      font-weight: bold;
-    }
-
-    .language {
-      background: #eef2ff;
-      color: #4f46e5;
-    }
-
-    main {
-      max-width: 1100px;
-      margin: auto;
-      padding: 65px 20px 80px;
-      text-align: center;
-    }
-
-    .tag {
-      display: inline-block;
-      padding: 8px 15px;
-      border-radius: 30px;
-      background: #e0e7ff;
-      color: #4338ca;
-      font-size: 13px;
-      font-weight: bold;
-    }
-
-    h1 {
-      font-size: clamp(34px, 6vw, 54px);
-      margin: 22px 0 12px;
-    }
-
-    .subtitle {
-      color: #64748b;
-      font-size: 17px;
-      line-height: 1.7;
-      max-width: 650px;
-      margin: 0 auto;
-    }
-
-    .plans {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 22px;
-      margin-top: 55px;
-      text-align: left;
-    }
-
-    .plan {
-      background: white;
-      padding: 28px;
-      border: 1px solid #e5e7eb;
-      border-radius: 18px;
-      box-shadow: 0 8px 25px rgba(0,0,0,.04);
-    }
-
-    .plan.featured {
-      border: 2px solid #6366f1;
-      position: relative;
-    }
-
-    .popular {
-      color: #4f46e5;
-      font-size: 12px;
-      font-weight: bold;
-    }
-
-    .plan h2 {
-      font-size: 23px;
-      margin: 14px 0;
-    }
-
-    .price {
-      font-size: 32px;
-      font-weight: 800;
-      margin: 18px 0 5px;
-    }
-
-    .period {
-      color: #94a3b8;
-      font-size: 13px;
-    }
-
-    .features {
-      list-style: none;
-      padding: 0;
-      margin: 25px 0;
-      line-height: 2.5;
-      color: #475569;
-      font-size: 14px;
-    }
-
-    .features li::before {
-      content: "✓";
-      color: #16a34a;
-      font-weight: bold;
-      margin-right: 10px;
-    }
-
-    .plan-button {
-      width: 100%;
-      background: #eef2ff;
-      color: #4f46e5;
-      padding: 13px;
-      cursor: default;
-    }
-
-    .featured .plan-button {
-      background: #4f46e5;
-      color: white;
-    }
-
-    .notice {
-      margin: 35px auto 0;
-      max-width: 650px;
-      padding: 18px;
-      background: #fff;
-      border: 1px solid #e5e7eb;
-      border-radius: 12px;
-      color: #64748b;
-      line-height: 1.7;
-      font-size: 14px;
-    }
-
-    footer {
-      background: white;
-      border-top: 1px solid #e5e7eb;
-      padding: 25px 6%;
-      display: flex;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 15px;
-      color: #64748b;
-      font-size: 14px;
-    }
-
-    footer a {
-      color: #64748b;
-      text-decoration: none;
-      margin-left: 15px;
-    }
-
-    @media(max-width: 800px) {
-      .plans { grid-template-columns: 1fr; }
-      main { padding-top: 40px; }
-      nav { gap: 12px; }
-    }
-  </style>
 </head>
-
 <body>
-
-<header>
-  <a class="logo" href="index.html">✓ PROTOOLS</a>
-
-  <nav>
-    <a href="qr.html" data-ru="QR-коды" data-en="QR Codes">QR-коды</a>
-    <a href="converter.html" data-ru="Конвертер" data-en="Converter">Конвертер</a>
-    <a href="compress.html" data-ru="Сжатие" data-en="Compression">Сжатие</a>
-    <a href="password.html" data-ru="Пароли" data-en="Passwords">Пароли</a>
-    <button class="language" id="languageBtn">EN</button>
-  </nav>
-</header>
-
-<main>
-  <span class="tag"
-    data-ru="PROTOOLS PREMIUM"
-    data-en="PROTOOLS PREMIUM">PROTOOLS PREMIUM</span>
-
-  <h1
-    data-ru="Больше возможностей"
-    data-en="More possibilities">Больше возможностей</h1>
-
-  <p class="subtitle"
-    data-ru="Мы работаем над расширенными возможностями PROTOOLS, чтобы сделать ваши инструменты ещё удобнее."
-    data-en="We are working on advanced PROTOOLS features to make your tools even more convenient.">
-    Мы работаем над расширенными возможностями PROTOOLS, чтобы сделать ваши инструменты ещё удобнее.
-  </p>
-
-  <section class="plans">
-
-    <article class="plan">
-      <h2 data-ru="Бесплатный" data-en="Free">Бесплатный</h2>
-      <div class="price">0 ₽</div>
-      <div class="period"
-        data-ru="Навсегда"
-        data-en="Forever">Навсегда</div>
-
-      <ul class="features">
-        <li data-ru="Основные инструменты" data-en="Basic tools">Основные инструменты</li>
-        <li data-ru="Генерация QR-кодов" data-en="QR code generation">Генерация QR-кодов</li>
-        <li data-ru="Сжатие изображений" data-en="Image compression">Сжатие изображений</li>
-        <li data-ru="Конвертация файлов" data-en="File conversion">Конвертация файлов</li>
-      </ul>
-
-      <button class="plan-button"
-        onclick="location.href='index.html'"
-        data-ru="Использовать бесплатно"
-        data-en="Use for free">Использовать бесплатно</button>
-    </article>
-
-    <article class="plan featured">
-      <div class="popular"
-        data-ru="★ БУДУЩИЙ PREMIUM"
-        data-en="★ UPCOMING PREMIUM">★ БУДУЩИЙ PREMIUM</div>
-
-      <h2>Premium</h2>
-      <div class="price"
-        data-ru="Скоро"
-        data-en="Coming soon">Скоро</div>
-
-      <div class="period"
-        data-ru="Расширенный тариф"
-        data-en="Advanced plan">Расширенный тариф</div>
-
-      <ul class="features">
-        <li data-ru="Расширенные лимиты файлов" data-en="Higher file limits">Расширенные лимиты файлов</li>
-        <li data-ru="Пакетная обработка" data-en="Batch processing">Пакетная обработка</li>
-        <li data-ru="Дополнительные форматы" data-en="Additional formats">Дополнительные форматы</li>
-        <li data-ru="Дополнительные функции" data-en="Extra features">Дополнительные функции</li>
-      </ul>
-
-      <button class="plan-button"
-        data-ru="Скоро будет доступно"
-        data-en="Coming soon"
-        disabled>Скоро будет доступно</button>
-    </article>
-
-    <article class="plan">
-      <h2
-        data-ru="Максимальный"
-        data-en="Ultimate">Максимальный</h2>
-
-      <div class="price"
-        data-ru="Скоро"
-        data-en="Coming soon">Скоро</div>
-
-      <div class="period"
-        data-ru="Дополнительные возможности"
-        data-en="Extra possibilities">Дополнительные возможности</div>
-
-      <ul class="features">
-        <li data-ru="Все возможности Premium" data-en="All Premium features">Все возможности Premium</li>
-        <li data-ru="Расширенная обработка" data-en="Advanced processing">Расширенная обработка</li>
-        <li data-ru="Новые функции" data-en="New features">Новые функции</li>
-        <li data-ru="Будущие обновления" data-en="Future updates">Будущие обновления</li>
-      </ul>
-
-      <button class="plan-button"
-        data-ru="Скоро будет доступно"
-        data-en="Coming soon"
-        disabled>Скоро будет доступно</button>
-    </article>
-
-  </section>
-
-  <div class="notice"
-    data-ru="Оплата и подписки пока не подключены. Сейчас все основные инструменты PROTOOLS доступны бесплатно. Мы сообщим об изменениях после запуска новых функций."
-    data-en="Payments and subscriptions are not available yet. All basic PROTOOLS tools are currently free. We will announce changes when new features launch.">
-    Оплата и подписки пока не подключены. Сейчас все основные инструменты PROTOOLS доступны бесплатно.
-  </div>
+<a class="skip" href="#main">К содержимому</a>
+<header><div class="wrap bar">
+<a class="logo" href="./">PRO<b>TOOLS</b></a>
+<button class="icon" id="menu" type="button" aria-label="Меню" aria-expanded="false">☰</button>
+<nav class="nav" aria-label="Инструменты"><a href="qr.html">QR</a><a href="converter.html">Конвертер</a><a href="compress.html">Сжатие</a><a href="translit.html">Лат↔Кир</a><a href="password.html">Пароли</a><a href="speed.html">Скорость</a></nav>
+<div class="langs"><a href="premium.html" hreflang="ru" lang="ru" aria-current=true>RU</a><a href="uz/premium.html" hreflang="uz" lang="uz">UZ</a><a href="en/premium.html" hreflang="en" lang="en">EN</a></div>
+<button class="icon" id="theme" type="button" aria-label="Сменить тему">◐</button>
+</div></header>
+<main id="main" class="wrap narrow">
+<div class="page-head"><h1>Премиум</h1><p class="lead">О платных функциях PROTOOLS.</p></div><div class="card prose"><h3>Пока всё бесплатно</h3><p>Платных тарифов и оплаты нет. Если появятся дополнительные функции, мы сообщим здесь.</p></div>
 </main>
-
-<footer>
-  <strong>✓ PROTOOLS</strong>
-
-  <div>
-    <a href="index.html" data-ru="Главная" data-en="Home">Главная</a>
-    <a href="about.html" data-ru="О нас" data-en="About">О нас</a>
-    <a href="privacy.html" data-ru="Конфиденциальность" data-en="Privacy">Конфиденциальность</a>
-    <a href="terms.html" data-ru="Условия" data-en="Terms">Условия</a>
-    <a href="contact.html" data-ru="Контакты" data-en="Contact">Контакты</a>
-  </div>
-
-  <span>© 2026 PROTOOLS</span>
-</footer>
-
-<script>
-  const languageBtn = document.getElementById("languageBtn");
-
-  function setLanguage(lang) {
-    document.documentElement.lang = lang;
-
-    document.querySelectorAll("[data-ru][data-en]").forEach(element => {
-      element.textContent = element.dataset[lang];
-    });
-
-    languageBtn.textContent = lang === "ru" ? "EN" : "RU";
-
-    localStorage.setItem("protools-language", lang);
-  }
-
-  const savedLanguage = localStorage.getItem("protools-language") || "ru";
-  setLanguage(savedLanguage);
-
-  languageBtn.addEventListener("click", () => {
-    const current = localStorage.getItem("protools-language") || "ru";
-    setLanguage(current === "ru" ? "en" : "ru");
-  });
-</script>
-
+<footer><div class="wrap"><div><b>PROTOOLS</b> · Бесплатные онлайн-инструменты.</div><nav><a href="guides.html">Руководства</a><a href="about.html">О нас</a><a href="contact.html">Контакты</a><a href="privacy.html">Конфиденциальность</a><a href="terms.html">Условия</a><a href="premium.html">Премиум</a></nav><div>© 2026 PROTOOLS</div></div></footer>
+<script>window.ROOT="";window.T={};</script>
+<script src="assets/common.js?v=b103ce31"></script>
 </body>
 </html>
