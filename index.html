@@ -19,26 +19,8 @@
 <link rel="manifest" href="manifest.webmanifest">
 <script>try{document.documentElement.dataset.theme=localStorage.getItem('pt-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}catch(e){}</script>
 <link rel="stylesheet" href="assets/style.css?v=b103ce31">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "PROTOOLS", "url": "https://tojiddinovjonibrk-hub.github.io/toolbox-uz/", "inLanguage": "ru"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Это бесплатно?", "acceptedAnswer": {"@type": "Answer", "text": "Да, все инструменты бесплатны и не требуют регистрации."}}, {"@type": "Question", "name": "Мои файлы куда-то загружаются?", "acceptedAnswer": {"@type": "Answer", "text": "Нет, изображения и тексты обрабатываются на вашем устройстве. Тест скорости передаёт только случайные данные."}}, {"@type": "Question", "name": "Можно ли пользоваться на телефоне?", "acceptedAnswer": {"@type": "Answer", "text": "Да. Сайт можно добавить на главный экран, как приложение."}}]}</script>
-</head>
-<body>
-<a class="skip" href="#main">К содержимому</a>
-<header><div class="wrap bar">
-<a class="logo" href="./">PRO<b>TOOLS</b></a>
-<button class="icon" id="menu" type="button" aria-label="Меню" aria-expanded="false">☰</button>
-<nav class="nav" aria-label="Инструменты"><a href="qr.html">QR</a><a href="converter.html">Конвертер</a><a href="compress.html">Сжатие</a><a href="translit.html">Лат↔Кир</a><a href="password.html">Пароли</a><a href="speed.html">Скорость</a></nav>
-<div class="langs"><a href="./" hreflang="ru" lang="ru" aria-current=true>RU</a><a href="uz/" hreflang="uz" lang="uz">UZ</a><a href="en/" hreflang="en" lang="en">EN</a></div>
-<button class="icon" id="theme" type="button" aria-label="Сменить тему">◐</button>
-</div></header>
-<main id="main" class="wrap">
-<section class="hero"><h1>Все нужные инструменты<br><span class="grad">в одном месте</span></h1><p class="lead">Бесплатно, без регистрации и установки. Файлы остаются на вашем устройстве.</p>
-<input class="search" id="search" type="search" placeholder="Найти инструмент…" aria-label="Найти инструмент…"></section><div class="grid" id="cards"><a class="card" href="qr.html"><div class="emoji" aria-hidden="true">📱</div><h3>QR-генератор</h3><p>QR-коды с вашими цветами и логотипом, скачивание в PNG и SVG. Данные не покидают устройство.</p></a><a class="card" href="converter.html"><div class="emoji" aria-hidden="true">🔄</div><h3>Конвертер изображений</h3><p>Пакетная конвертация изображений и сборка нескольких фото в один PDF прямо в браузере.</p></a><a class="card" href="compress.html"><div class="emoji" aria-hidden="true">📦</div><h3>Сжатие изображений</h3><p>Уменьшайте размер JPG, PNG и WebP пачками. Файлы обрабатываются только на вашем устройстве.</p></a><a class="card" href="translit.html"><div class="emoji" aria-hidden="true">🔤</div><h3>Латиница ↔ Кириллица</h3><p>Переводите узбекский текст из латиницы в кириллицу и обратно мгновенно.</p></a><a class="card" href="password.html"><div class="emoji" aria-hidden="true">🔐</div><h3>Генератор паролей</h3><p>Криптографически случайные пароли. Создаются на устройстве и никуда не отправляются.</p></a><a class="card" href="speed.html"><div class="emoji" aria-hidden="true">🚀</div><h3>Тест скорости</h3><p>Проверьте скорость соединения: пинг, джиттер, загрузка и отдача в несколько потоков.</p></a></div><h2>Частые вопросы</h2><details><summary>Это бесплатно?</summary><p>Да, все инструменты бесплатны и не требуют регистрации.</p></details><details><summary>Мои файлы куда-то загружаются?</summary><p>Нет, изображения и тексты обрабатываются на вашем устройстве. Тест скорости передаёт только случайные данные.</p></details><details><summary>Можно ли пользоваться на телефоне?</summary><p>Да. Сайт можно добавить на главный экран, как приложение.</p></details>
-<p class="msg center" id="none" role="status" hidden>Ничего не найдено</p>
-<script>(()=>{const norm=s=>s.toLowerCase().replace(/['’‘ʻʼ`]/g,'').replace(/-/g,' '),words={"qr": "qr код kod вайфай wifi визитка", "converter": "конвертер пдф pdf jpg png webp rasm фото", "compress": "сжать siqish фото rasm уменьшить", "translit": "транслит латиница кириллица лотин кирилл lotin kirill uzbek oʻzbek узбек", "password": "пароль parol password", "speed": "скорость интернет tezlik ping пинг"};
-document.getElementById('search').oninput=e=>{const q=norm(e.target.value).trim().split(/\s+/);let n=0;document.querySelectorAll('#cards a').forEach(a=>{const id=a.getAttribute('href').replace('.html',''),h=norm(a.textContent+' '+id+' '+words[id]);a.hidden=!q.every(w=>h.includes(w));n+=!a.hidden});document.getElementById('none').hidden=n>0}})()</script>
-</main>
-<footer><div class="wrap"><div><b>PROTOOLS</b> · Бесплатные онлайн-инструменты.</div><nav><a href="guides.html">Руководства</a><a href="about.html">О нас</a><a href="contact.html">Контакты</a><a href="privacy.html">Конфиденциальность</a><a href="terms.html">Условия</a><a href="premium.html">Премиум</a></nav><div>© 2026 PROTOOLS</div></div></footer>
-<script>window.ROOT="";window.T={};</script>
-<script src="assets/common.js?v=b103ce31"></script>
-</body>
-</html>
+<style>
+  /* Стили для фото в карточках */
+  .card .card-img { width: 64px; height: 64px; object-fit: cover; border-radius: 14px; display: block; margin: 0 auto 12px; box-shadow: 0 4px 12px rgba(0,0,0,.12); }
+  /* Галерея внизу */
+  .gallery { display: grid;
